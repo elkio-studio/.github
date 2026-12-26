@@ -8,7 +8,7 @@ We take the work seriously. Ourselves, less.
 
 ## Now building
 
-**[UsTwo](https://github.com/elkio-studio/UsTwo)** — a private shelf for the things you share. Films, series, places, reads and wishes, each in its own drawer. It works. It's also unfinished.
+**UsTwo** — a private shelf for the things you share. Films, series, places, reads and wishes, each in its own drawer. It's unfinished, and we're building it.
 
 ## Find us
 
